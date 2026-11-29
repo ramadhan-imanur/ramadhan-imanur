@@ -1,9 +1,9 @@
 {
-  "Python": 16030,
   "JavaScript": 3880,
-  "CSS": 3499,
   "HTML": 12115,
+  "CSS": 3499,
+  "Python": 16030,
+  "SQL": 687,
   "LaTeX": 757,
-  "Shell": 63,
-  "SQL": 687
+  "Shell": 63
 }
